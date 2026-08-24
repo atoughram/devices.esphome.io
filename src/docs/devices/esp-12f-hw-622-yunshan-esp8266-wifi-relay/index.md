@@ -6,7 +6,7 @@ standard: global
 board: esp12e
 ---
 
-The Yunshan ESP-12F (HW-622) is an ESP8266 development board featuring an onboard 7–30 V DC power supply, a 250 V / 10 A relay output, and a single optoisolated input channel.
+The Yunshan ESP-12F (HW-622) is an ESP8266 development board featuring an onboard 7–30 V DC power supply, a 250 V / 10 A relay output, and a single opt-isolated input channel. These boards are readily available on AliExpress.
 
 ![HW-622 Pinout & Overview](hw-622.jpg)
 
